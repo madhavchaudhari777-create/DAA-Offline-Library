@@ -19,7 +19,7 @@ const FILES_TO_CACHE = [
     "./codes/quickSort.cpp",
     "./codes/RabinKarp.cpp",
     "./codes/RandomizedQuickSort.cpp",
-    "./codes/strassens.cpp",
+    "./codes/strassenss.cpp",
     "./codes/StringMatching.cpp",
     "./codes/SumOfSubsets.cpp"
 ];
