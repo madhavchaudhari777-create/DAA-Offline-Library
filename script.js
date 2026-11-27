@@ -11,7 +11,7 @@ const programFiles = [
     "quickSort.cpp",
     "RabinKarp.cpp",
     "RandomizedQuickSort.cpp",
-    "strassens.cpp",
+    "strassenss.cpp",
     "StringMatching.cpp",
     "SumOfSubsets.cpp"
 ];
