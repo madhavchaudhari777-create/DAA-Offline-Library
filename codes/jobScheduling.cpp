@@ -1,3 +1,21 @@
+/*
+INPUT / OUTPUT GUIDE - JOB SEQUENCING WITH DEADLINES
+NO keyboard input is requested in the current code.
+Five jobs are hard-coded as {job ID, deadline, profit}:
+J1: deadline 2, profit 100
+J2: deadline 1, profit 50
+J3: deadline 2, profit 80
+J4: deadline 3, profit 70
+J5: deadline 1, profit 60
+
+EXPECTED RESULT:
+Selected Jobs: J3 J1 J4
+Maximum Profit: 250
+
+NOTE: Edit the jobs[] list and n to test other data.
+Each job takes exactly one time slot; deadlines are positive.
+The slot array size must be large enough for the maximum deadline.
+*/
 #include <iostream>
 #include <algorithm>
 using namespace std;

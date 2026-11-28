@@ -1,3 +1,21 @@
+/*
+INPUT / OUTPUT GUIDE - FRACTIONAL KNAPSACK
+NO keyboard input is requested in the current code.
+The items and capacity are hard-coded in main():
+
+Item 1: value 60, weight 10
+Item 2: value 100, weight 20
+Item 3: value 120, weight 30
+Knapsack capacity: 50
+
+EXPECTED RESULT:
+Items are considered by decreasing value/weight ratio.
+The maximum value is 240 (items 1 and 2 completely, and
+2/3 of item 3).
+
+NOTE: To try different data, edit n, capacity, and the Item
+initializer list in main(). Fractions of an item are allowed.
+*/
 #include <iostream>
 #include <algorithm>
 #include <iomanip>

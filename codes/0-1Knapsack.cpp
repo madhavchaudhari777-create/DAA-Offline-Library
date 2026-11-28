@@ -1,3 +1,26 @@
+/*
+INPUT / OUTPUT GUIDE - 0/1 KNAPSACK
+This program takes input from the keyboard.
+Enter in this order:
+1) Number of items
+2) All item weights (space-separated)
+3) All item profits (space-separated)
+4) Knapsack capacity
+
+SAMPLE INPUT:
+3
+10 20 30
+60 100 120
+50
+
+EXPECTED RESULT:
+Maximum Profit = 220
+The selected items are item 2 and item 3 (total weight 50).
+The DP table is also printed.
+
+NOTE: Each item can be selected completely or not selected;
+fractions of items are not allowed.
+*/
 
 #include <iostream>
 #include <vector>

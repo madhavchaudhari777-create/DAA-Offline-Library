@@ -1,3 +1,18 @@
+/*
+INPUT / OUTPUT GUIDE - FIND MAXIMUM AND MINIMUM
+NO keyboard input is requested in the current code.
+The array is hard-coded as:
+70 250 50 80 140 12 14
+
+EXPECTED RESULT:
+Maximum = 250
+Minimum = 12
+The program also displays divide/combine steps and comparison
+counts.
+
+NOTE: To test another array, edit A[] in main(). The number
+of elements is calculated automatically from the array.
+*/
 #include <iostream>
 using namespace std;
 int comparisons = 0;

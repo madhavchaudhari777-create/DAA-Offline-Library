@@ -1,3 +1,16 @@
+/*
+INPUT / OUTPUT GUIDE - MERGE SORT
+NO keyboard input is requested in the current code.
+The array is hard-coded as:
+38 27 43 3 9 82 10
+
+EXPECTED RESULT:
+Sorted Array: [ 3 9 10 27 38 43 82 ]
+The program also prints split/merge steps and total comparisons.
+
+NOTE: To test another array, edit arr[] in main(). The size is
+calculated automatically.
+*/
 #include <iostream>
 using namespace std;
 int comparisons = 0;

@@ -1,3 +1,22 @@
+/*
+INPUT / OUTPUT GUIDE - NAIVE STRING MATCHING
+This program takes two lines of keyboard input:
+1) Enter the complete text.
+2) Enter the pattern to find inside the text.
+
+SAMPLE INPUT:
+AABAACAADAABAABA
+AABA
+
+EXPECTED OUTPUT:
+Pattern found at index: 0
+Pattern found at index: 9
+Pattern found at index: 12
+
+NOTE: Indexes start from 0. Matching is case-sensitive.
+Enter a non-empty pattern; the pattern cannot be longer than
+the text if you expect a match.
+*/
 
 #include <iostream>
 #include <string>

@@ -1,3 +1,22 @@
+/*
+INPUT / OUTPUT GUIDE - STRASSEN'S MATRIX MULTIPLICATION
+NO keyboard input is requested in the current code.
+Two 2 x 2 matrices are hard-coded:
+
+A =       B =
+1 2       5 6
+3 4       7 8
+
+EXPECTED RESULT MATRIX C:
+19 22
+43 50
+
+The program also displays the seven intermediate products M1
+through M7.
+
+NOTE: This implementation is specifically for 2 x 2 matrices.
+To test other values, edit the A and B initializers in main().
+*/
 #include <iostream>
 using namespace std;
 void strassen(int A[2][2], int B[2][2], int C[2][2])

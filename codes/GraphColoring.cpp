@@ -1,3 +1,19 @@
+/*
+INPUT / OUTPUT GUIDE - GRAPH COLORING
+NO keyboard input is requested in the current code.
+The graph is hard-coded as a 4 x 4 adjacency matrix for
+vertices A, B, C, D. 1 means an edge exists; 0 means no edge.
+The program uses 2 colors: Red and Green.
+
+EXPECTED RESULT:
+The program reports that no valid 2-coloring exists for this
+graph, because A, B, and C form a triangle (each is connected
+to the other two).
+
+NOTE: To test another graph, edit the graph[][] matrix, V,
+and M/colors as appropriate. The matrix must represent the
+same undirected edges in both directions.
+*/
 
 #include <iostream>
 #include <string>

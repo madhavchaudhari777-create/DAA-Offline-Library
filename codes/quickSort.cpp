@@ -1,3 +1,17 @@
+/*
+INPUT / OUTPUT GUIDE - QUICK SORT
+NO keyboard input is requested in the current code.
+The array is hard-coded as:
+24 9 29 14 19 27
+
+EXPECTED RESULT:
+Sorted array: 9 14 19 24 27 29
+The program also displays pivot positions, swaps, and
+comparisons.
+
+NOTE: The last element is selected as the pivot. To test
+another array, edit A[] in main().
+*/
 #include <iostream>
 using namespace std;
 int swaps = 0;

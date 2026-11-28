@@ -1,3 +1,20 @@
+/*
+INPUT / OUTPUT GUIDE - RABIN-KARP STRING MATCHING
+This program takes two lines of keyboard input:
+1) Enter the complete text string.
+2) Enter the pattern to search for in that text.
+
+SAMPLE INPUT:
+ABCCDDAEFG
+CDD
+
+EXPECTED OUTPUT:
+Pattern found at position: 2
+
+NOTE: Positions are zero-based (the first character is index 0).
+Enter the pattern exactly as it appears; matching is case-sensitive.
+Do not leave the pattern empty.
+*/
 
 #include <iostream>
 #include <string>

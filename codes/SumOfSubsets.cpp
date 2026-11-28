@@ -1,3 +1,24 @@
+/*
+INPUT / OUTPUT GUIDE - SUM OF SUBSETS
+This program takes keyboard input in this order:
+1) Number of elements
+2) The elements (space-separated)
+3) Target sum
+
+SAMPLE INPUT:
+5
+2 3 5 6 8
+8
+
+EXPECTED OUTPUT:
+Subsets with sum 8:
+{ 2 3  }
+{ 8  }
+
+NOTE: The program sorts the values before searching. This
+implementation is intended for non-negative elements because
+its pruning checks assume non-negative values.
+*/
 
 #include <iostream>
 #include <vector>

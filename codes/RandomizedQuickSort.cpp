@@ -1,3 +1,21 @@
+/*
+INPUT / OUTPUT GUIDE - RANDOMIZED QUICK SORT
+This program takes keyboard input in this order:
+1) Number of elements (n)
+2) n integer elements separated by spaces
+
+SAMPLE INPUT:
+6
+24 9 29 14 19 27
+
+EXPECTED OUTPUT:
+Randomized Quick Sort: 9 14 19 24 27 29
+Ordinary Quick Sort: 9 14 19 24 27 29
+
+NOTE: The randomized version may choose different pivots on
+different runs, but both methods should produce the same sorted
+array. Enter a non-negative number for n.
+*/
 
 #include <iostream>
 #include <vector>

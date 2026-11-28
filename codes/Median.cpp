@@ -1,3 +1,19 @@
+/*
+INPUT / OUTPUT GUIDE - MEDIAN OF TWO SORTED ARRAYS
+NO keyboard input is requested in the current code.
+Two sorted arrays are hard-coded:
+A = 1 3 8 9 15
+B = 7 11 18 19 21
+
+EXPECTED RESULT:
+Median using Merge: 9
+Median using Divide and Conquer: 9
+
+NOTE: Both arrays must be sorted in ascending order and must
+have the same number of elements for the current divide-and-
+conquer implementation. To test other values, edit A and B
+in main().
+*/
 #include <iostream>
 #include <vector>
 using namespace std;

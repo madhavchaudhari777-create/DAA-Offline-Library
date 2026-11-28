@@ -1,3 +1,19 @@
+/*
+INPUT / OUTPUT GUIDE - BINARY SEARCH
+NO keyboard input is requested in the current code.
+The sorted array and search keys are hard-coded in main():
+Array: 2 5 8 12 16 23 38 56 72 91
+Search keys: 23 and 40
+
+EXPECTED RESULT:
+23 found at index 5
+40 not found
+The comparison count for each search is also displayed.
+
+NOTE: Indexing starts from 0. Binary Search requires the array
+to be sorted in ascending order. To test another value, change
+the key passed to binarySearch() in main().
+*/
 #include <iostream>
 using namespace std;
 int comparisons = 0;
